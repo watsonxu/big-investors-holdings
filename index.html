@@ -69,11 +69,11 @@ tr:hover td{background:#f8faff}
 <body>
 <div class=container>
 <div class=header>
-<div><h1>📊 二级市场大佬持仓看板</h1><div class=subtitle>巴菲特 · 段永平 · 木头姐 · 李录 · 但斌 · 高盛 · 贝莱德 · 橡树 · Baupost · 潘兴 · 第三点 · 伯里 · 佩洛西 · 特朗普 — 11家 2026 Q2 13F + 伯里13F(2025Q3) + 佩洛西国会披露 + 特朗普总统披露</div></div>
-<div class=header-right><div>数据: 13F为2026 Q2(Q3申报11/14截止) · 佩洛西/特朗普更新至10月 · 更新 2026-10-16</div><div class=data-time id=refreshTime>加载中...</div><button class=refresh-btn onclick=refreshData()>🔄 刷新</button></div>
+<div><h1>📊 二级市场大佬持仓看板</h1><div class=subtitle>巴菲特 · 段永平 · 木头姐 · 李录 · 但斌 · 高盛 · 贝莱德 · 橡树 · Baupost · 潘兴 · 第三点 · 伯里 · 佩洛西 · 特朗普 — 11家 13F(但斌已交Q3, 其余Q2) + 伯里13F(2025Q3) + 佩洛西国会披露 + 特朗普总统披露</div></div>
+<div class=header-right><div>数据: 13F多为2026 Q2 · 但斌已交Q3(10/22) · 其余Q3申报11/14截止 · 佩洛西/特朗普更新至10月 · 更新 2026-10-25</div><div class=data-time id=refreshTime>加载中...</div><button class=refresh-btn onclick=refreshData()>🔄 刷新</button></div>
 </div>
 <div class=summary-grid id=summaryCards></div>
-<div style="font-size:11px;color:#999;margin:-14px 0 20px;line-height:1.5">收益率口径：<b>近一年</b>=公开载体总回报(2025-10-16→2026-10-15)，无公开载体的私募标「—」并注明原因；<b>历年年化</b>=各人公开的长期业绩，区间已在卡片中标注。高盛/贝莱德为其上市母公司股价回报，非旗下基金。非投资建议。</div>
+<div style="font-size:11px;color:#999;margin:-14px 0 20px;line-height:1.5">收益率口径：<b>近一年</b>=公开载体总回报(2025-10-24→2026-10-23)，无公开载体的私募标「—」并注明原因；<b>历年年化</b>=各人公开的长期业绩，区间已在卡片中标注。高盛/贝莱德为其上市母公司股价回报，非旗下基金。非投资建议。</div>
 <div class=section>
 <div class=section-title>📋 持仓明细 <span class=count>点击上方卡片 / Tab 切换 · 后三位口径不同，已单独标注</span></div>
 <div class=tabs id=detailTabs></div>
@@ -133,12 +133,12 @@ h:[
 ['GOOGL','Alphabet A',24.55,'$9.09亿','2,543K','持平'],['GOOG','Alphabet C',23.39,'$8.66亿','2,451K','持平'],['PDD','Pinduoduo ADR',22.17,'$8.21亿','10,761K','+133%大幅加仓'],['BRK.B','Berkshire Hathaway B',14.98,'$5.55亿','1,108K','+23%'],['EWBC','East West Bancorp',9.68,'$3.58亿','2,776K','持平'],['CROX','Crocs Inc',2.89,'$1.07亿','887K','持平'],['TME','Tencent Music ADR',1.49,'$0.55亿','6,591K','持平'],['AAPL','Apple Inc',0.86,'$0.32亿','111K','持平']],
 mv:[['PDD','拼多多','+133%大幅加仓 升至第3大重仓'],['BAC','美国银行','清仓(此前-71%)'],['SPGI/MCO/HRB/MSCI','标普全球/穆迪/H&R/MSCI','清仓Q1新建仓'],['OXY','西方石油','清仓'],['GOOGL+GOOG','谷歌A+C','合计~48% 第一重仓']]},
 
-danbin:{id:'danbin',name:'但斌',full:'但斌 / 东方港湾',color:'#E65100',aum:'$16.5亿(Q2)',aumNum:16.5,source:'SEC 13F Q2 2026原始数据',url:'https://www.sec.gov/Archives/edgar/data/2046333/000204633326000003/0002046333-26-000003-index.htm',
-q2:true,note:'✅ Q2已提交(8/11) · 13只持仓 · 约¥111亿 · 环比+45.6%',
-ia:{Technology:22,Semis:75,Consumer:3,Other:0},
+danbin:{id:'danbin',name:'但斌',full:'但斌 / 东方港湾',color:'#E65100',aum:'$14.7亿(Q3)',aumNum:14.7,source:'SEC 13F Q3 2026原始数据(10/22提前申报)',url:'https://www.sec.gov/Archives/edgar/data/2046333/000204633326000004/',
+q2:true,q3:true,note:'✅ Q3已提交(10/22 提前申报) · 13只持仓 · 约¥105亿 · 换仓剧烈',
+ia:{Semis:62,Technology:36,Other:2},
 h:[
-['GOOG','Alphabet C',22.48,'$3.71亿','1,049,653','第一大重仓 减仓'],['INTC','Intel Corp',15.65,'$2.58亿','1,849,390','新建仓 第2大重仓'],['NVDA','NVIDIA Corp',13.15,'$2.17亿','1,083,827','第3大重仓'],['SNDK','SanDisk',10.65,'$1.76亿','77,276','新建仓 第4大重仓'],['MU','Micron Tech',10.33,'$1.70亿','147,587','+102%大幅加仓'],['AMD','AMD Inc',8.85,'$1.46亿','251,437','新建仓'],['MRVL','Marvell Tech',7.93,'$1.31亿','439,119','新建仓'],['TSM','TSMC ADR',3.97,'$0.66亿','137,289','新建仓'],['ARM','Arm Holdings',3.24,'$0.53亿','150,573','新建仓'],['AVGO','Broadcom Inc',1.51,'$0.25亿','65,947','新建仓'],['LITE','Lumentum',1.36,'$0.22亿','26,122','新建仓'],['AMZN','Amazon.com',0.87,'$0.14亿','59,897','减持'],['META','Meta Platforms',0.01,'$0.001亿','241','微量']],
-mv:[['清仓6只','苹果/特斯拉/TQQQ/谷歌A/GGLL/Circle','Q2大换血 清仓6只'],['INTC','英特尔','新建仓 第2大重仓 AI硬件'],['SNDK','闪迪','新建仓 第4大重仓 存储'],['MU','美光','+102%大幅加仓 存储'],['AMD/MRVL','超威/迈威尔','新建仓 AI芯片'],['ARM/AVGO/LITE','ARM/博通/Lumentum','新建仓 AI硬件'],['GOOG','谷歌','第1大重仓 减至~23%']]},
+['GOOG','Alphabet C',26.92,'$3.95亿','1,160,244','第1大重仓 +10.5%'],['NVDA','NVIDIA Corp',19.16,'$2.81亿','1,232,505','第2大重仓 +13.7%'],['INTC','Intel Corp',14.39,'$2.11亿','1,758,128','第3大重仓 -4.9%'],['MU','Micron Tech',10.94,'$1.61亿','150,893','+2.2%'],['SNDK','SanDisk',9.33,'$1.37亿','78,759','+1.9%'],['AAPL','Apple Inc',6.22,'$0.91亿','274,351','重新建仓 清仓后买回'],['TSM','TSMC ADR',4.28,'$0.63亿','137,674','持平'],['AMD','AMD Inc',3.82,'$0.56亿','91,594','-63.6%大幅减持'],['AMZN','Amazon.com',2.39,'$0.35亿','140,992','+135%大幅加仓'],['SPACEX','SpaceX',1.08,'$0.16亿','105,488','新建仓'],['META','Meta Platforms',0.81,'$0.12亿','16,374','大幅加仓'],['LITE','Lumentum',0.65,'$0.10亿','9,804','-62.5%减持'],['AVGO','Broadcom Inc',0.01,'$0.001亿','364','-99.4%近乎清仓']],
+mv:[['清仓','迈威尔MRVL / ARM','Q3清仓两只AI硬件'],['AVGO/AMD/LITE','博通/超威/Lumentum','-99.4%/-63.6%/-62.5% 大砍'],['AAPL','苹果','Q2清仓后Q3重新买回 $0.91亿'],['SPACEX','SpaceX','新建仓 $0.16亿 布局太空'],['AMZN/META','亚马逊/Meta','+135% / 大幅加仓 AI应用'],['GOOG/NVDA','谷歌/英伟达','+10.5% / +13.7% 双加持'],['结构','半导体占比','75% → 62% 集中度下降']]},
 
 gsam:{id:'gsam',name:'高盛GSAM',full:'Goldman Sachs Asset Management',color:'#003A70',aum:'$11,516亿(Q2)',aumNum:11516,source:'SEC 13F Q2 2026 (13radar)',url:'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886982&type=13F&dateb=&owner=include&count=10',
 q2:true,note:'✅ Q2已提交(8/14) · 14,070只持仓 · 总价值$11,516亿(含全部实体)',
@@ -201,27 +201,27 @@ mv:[['BE','Bloom Energy','7月末起连续买入(股票+看涨期权) 9/8披露�
 trump:{id:'trump',name:'特朗普',full:'Donald Trump / 总统财务披露 (OGE 278e)',color:'#0D47A1',aum:'数十亿美元(区间披露)',aumNum:0,source:'OGE 278e + STOCK Act 交易申报',url:'https://www.oge.gov/web/oge.nsf/Officials%27+Financial+Disclosures',
 q2:false,mode:'disc',disc:'总统披露',chartSkip:true,note:'⚠️ 非13F · 金额为披露区间 · 交易极频繁(Q1约3,700笔 / 6月1,051笔 / Q3 517笔) · 核心资产DJT',
 h:[
-['BRK.B','伯克希尔B','$5M–$25M','普通股','6月大举买入','新建'],['V','Visa','$5M–$25M','普通股','6月买入','新建'],['MA','万事达','$5M–$25M','普通股','6月买入','新建'],['CTAS','信达思','$5M–$25M','普通股','6月买入','新建'],['MCD','麦当劳','$1M–$5M','普通股','Q3买入(8/10)','新建'],['CMCSA','康卡斯特','$1M–$5M','普通股','Q3买入(8/10)','新建'],['MSFT','微软','$5M–$25M','普通股','Q3增持(8/10)','增持'],['AMZN','亚马逊','$5M–$25M','普通股','持有','持仓'],['META','Meta','$1M–$5M','普通股','6月减持 · Q3再度买入押中反弹','增持'],['NVDA','英伟达','$1M–$5M','普通股','Q1买入 · Q3再加($25-50万)','增持'],['AAPL','苹果','$1M–$5M','普通股','Q1买入(3/2)','增持'],['ORCL','甲骨文','$1M–$5M','普通股','Q1买入 · Q3增持','增持'],['AMD','AMD','—','普通股','Q3卖出(8/21)','卖出'],['BA','波音','$1M–$5M','普通股','Q1买入','增持'],['COST','好市多','$1M–$5M','普通股','Q1买入','增持'],['NFLX','奈飞','$1M–$5M','普通股','此前披露大幅卖出','卖出'],['DIS/WBD/CMCSA','迪士尼/华纳/康卡斯特','$1M–$5M','普通股','持续交易传媒股','交易'],['DJT','特朗普媒体','核心资产','普通股','2026年腰斩 账面损失约$8亿','持有']],
-mv:[['MSFT/MCD/CMCSA','微软/麦当劳/康卡斯特','Q3买入 各$100万-500万(8/10报告)'],['AMD','AMD','8/21卖出'],['NVDA/ORCL/META','英伟达/甲骨文/Meta','Q3买入 英伟达$25-50万'],['META','Meta','8月再度买入 押中反弹'],['SpaceX','SpaceX债券','8月买入 太空新政前夕'],['BRK.B/V/MA/CTAS','伯克希尔/Visa/万事达/信达思','6月大举买入'],['NFLX','奈飞','此前披露大幅卖出'],['DJT','特朗普媒体','2026年腰斩 账面损失约$8亿']]}
+['BRK.B','伯克希尔B','$5M–$25M','普通股','6月大举买入','新建'],['V','Visa','$5M–$25M','普通股','6月买入','新建'],['MA','万事达','$5M–$25M','普通股','6月买入','新建'],['CTAS','信达思','$5M–$25M','普通股','6月买入','新建'],['META','Meta','$5M–$25M','普通股','6月减持 · Q3买回最高$2500万','增持'],['MSFT','微软','$5M–$25M','普通股','Q3增持(8/10)','增持'],['AMZN','亚马逊','$5M–$25M','普通股','持有','持仓'],['MCD','麦当劳','$1M–$5M','普通股','Q3买入(8/10)','新建'],['CMCSA','康卡斯特','$1M–$5M','普通股','Q3买入(8/10)','新建'],['T','AT&T','$1M–$5M','普通股','Q3买入','新建'],['NVDA','英伟达','$1M–$5M','普通股','Q1买入 · Q3再加($25-50万)','增持'],['AAPL','苹果','$1M–$5M','普通股','Q1买入(3/2)','增持'],['ORCL','甲骨文','$1M–$5M','普通股','Q1买入 · Q3增持','增持'],['BA','波音','$1M–$5M','普通股','Q1买入','增持'],['COST','好市多','$1M–$5M','普通股','Q1买入','增持'],['AMD','AMD','$1M–$5M','普通股','Q3卖出(8/21)','卖出'],['MU','美光','$1M–$5M','普通股','Q3卖出','卖出'],['NFLX','奈飞','$1M–$5M','普通股','此前披露大幅卖出','卖出'],['DIS/WBD','迪士尼/华纳','$1M–$5M','普通股','持续交易传媒股','交易'],['DJT','特朗普媒体','核心资产','普通股','2026年腰斩 账面损失约$8亿','持有']],
+mv:[['META','Meta','Q3买回 最高$2500万 本季最大单笔'],['MSFT/MCD/CMCSA','微软/麦当劳/康卡斯特','Q3买入 各$100万-500万(8/10报告)'],['T','AT&T','Q3买入 $100万-500万'],['AMD/MU','AMD/美光','Q3分别卖出 $100万-500万'],['NVDA/ORCL','英伟达/甲骨文','Q3增持 英伟达$25-50万'],['SpaceX','SpaceX债券','8月买入 太空新政前夕'],['BRK.B/V/MA/CTAS','伯克希尔/Visa/万事达/信达思','6月大举买入'],['DJT','特朗普媒体','2026年腰斩 账面损失约$8亿']]}
 };
 
 /* ========== 大佬共识 ========== */
 const CC=[
-{ticker:'NVDA',company:'英伟达',h:[{n:'贝莱德',p:'5.77%',d:'第一重仓'},{n:'高盛GSAM',p:'4.42%',d:'第一重仓'},{n:'段永平',p:'6.58%',d:'-55%减持'},{n:'但斌',p:'13.15%',d:'第3大重仓'},{n:'木头姐',p:'1.16%',d:'-17%'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$1M–$5M',d:'Q1买入'},{n:'伯里',p:'Put',d:'看跌期权$1.87亿'}]},
-{ticker:'AAPL',company:'苹果',h:[{n:'巴菲特',p:'22.04%',d:'第一重仓'},{n:'段永平',p:'41.05%',d:'第一重仓'},{n:'贝莱德',p:'5.00%',d:'减持'},{n:'但斌',p:'0%',d:'Q2清仓'},{n:'高盛GSAM',p:'3.57%',d:'第3重仓'},{n:'李录',p:'0.86%',d:'微量'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$1M–$5M',d:'Q1买入'}]},
-{ticker:'GOOGL',company:'谷歌',h:[{n:'巴菲特',p:'12.62%',d:'Q2大幅增持'},{n:'李录',p:'47.94%',d:'第一重仓'},{n:'但斌',p:'22.48%',d:'第一重仓(仅GOOG)'},{n:'段永平',p:'3.64%',d:'-47%'},{n:'贝莱德',p:'2.30%',d:'第5重仓'},{n:'高盛GSAM',p:'3.20%',d:'重仓'},{n:'Baupost',p:'9.4%',d:'加仓'},{n:'潘兴广场',p:'0%',d:'Q2清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'}]},
+{ticker:'NVDA',company:'英伟达',h:[{n:'贝莱德',p:'5.77%',d:'第一重仓'},{n:'高盛GSAM',p:'4.42%',d:'第一重仓'},{n:'段永平',p:'6.58%',d:'-55%减持'},{n:'但斌',p:'19.16%',d:'第2大重仓 Q3加仓'},{n:'木头姐',p:'1.16%',d:'-17%'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$1M–$5M',d:'Q1买入'},{n:'伯里',p:'Put',d:'看跌期权$1.87亿'}]},
+{ticker:'AAPL',company:'苹果',h:[{n:'巴菲特',p:'22.04%',d:'第一重仓'},{n:'段永平',p:'41.05%',d:'第一重仓'},{n:'贝莱德',p:'5.00%',d:'减持'},{n:'但斌',p:'6.22%',d:'Q3重新买回'},{n:'高盛GSAM',p:'3.57%',d:'第3重仓'},{n:'李录',p:'0.86%',d:'微量'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$1M–$5M',d:'Q1买入'}]},
+{ticker:'GOOGL',company:'谷歌',h:[{n:'巴菲特',p:'12.62%',d:'Q2大幅增持'},{n:'李录',p:'47.94%',d:'第一重仓'},{n:'但斌',p:'26.92%',d:'第一重仓(仅GOOG)'},{n:'段永平',p:'3.64%',d:'-47%'},{n:'贝莱德',p:'2.30%',d:'第5重仓'},{n:'高盛GSAM',p:'3.20%',d:'重仓'},{n:'Baupost',p:'9.4%',d:'加仓'},{n:'潘兴广场',p:'0%',d:'Q2清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'}]},
 {ticker:'MSFT',company:'微软',h:[{n:'贝莱德',p:'3.37%',d:'第三重仓'},{n:'高盛GSAM',p:'2.99%',d:'+20%'},{n:'潘兴广场',p:'11.89%',d:'Q2增持 第3大重仓'},{n:'段永平',p:'1.47%',d:'-26%'},{n:'第三点',p:'0%',d:'清仓'},{n:'但斌',p:'0%',d:'清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$5M–$25M',d:'持有'}]},
 {ticker:'TSLA',company:'特斯拉',h:[{n:'木头姐',p:'8.19%',d:'第一重仓'},{n:'段永平',p:'7.44%',d:'持平'},{n:'贝莱德',p:'1.35%',d:'减持'},{n:'但斌',p:'0%',d:'Q2清仓'},{n:'高盛GSAM',p:'1.46%',d:'-16%'}]},
-{ticker:'AMZN',company:'亚马逊',h:[{n:'潘兴广场',p:'10.49%',d:'Q2减持25% 第4大重仓'},{n:'Baupost',p:'17.4%',d:'第一重仓 +20%'},{n:'第三点',p:'8.92%',d:'增持'},{n:'贝莱德',p:'2.50%',d:'第4重仓'},{n:'高盛GSAM',p:'1.83%',d:'第6重仓'},{n:'木头姐',p:'2.20%',d:'持仓'},{n:'但斌',p:'0.87%',d:'减持'},{n:'巴菲特',p:'0%',d:'清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$5M–$25M',d:'持有'}]},
-{ticker:'AVGO',company:'博通',h:[{n:'贝莱德',p:'2.24%',d:'第6重仓'},{n:'高盛GSAM',p:'1.37%',d:'第8重仓'},{n:'但斌',p:'1.51%',d:'新建仓'},{n:'木头姐',p:'0.98%',d:'新建仓'},{n:'第三点',p:'0%',d:'清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'}]},
-{ticker:'TSM',company:'台积电',h:[{n:'第三点',p:'4.70%',d:'增持'},{n:'但斌',p:'3.97%',d:'新建仓'},{n:'高盛GSAM',p:'0.94%',d:'+83%'},{n:'木头姐',p:'1.39%',d:'-16%'},{n:'段永平',p:'0%',d:'清仓'}]},
+{ticker:'AMZN',company:'亚马逊',h:[{n:'潘兴广场',p:'10.49%',d:'Q2减持25% 第4大重仓'},{n:'Baupost',p:'17.4%',d:'第一重仓 +20%'},{n:'第三点',p:'8.92%',d:'增持'},{n:'贝莱德',p:'2.50%',d:'第4重仓'},{n:'高盛GSAM',p:'1.83%',d:'第6重仓'},{n:'木头姐',p:'2.20%',d:'持仓'},{n:'但斌',p:'2.39%',d:'Q3 +135%'},{n:'巴菲特',p:'0%',d:'清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$5M–$25M',d:'持有'}]},
+{ticker:'AVGO',company:'博通',h:[{n:'贝莱德',p:'2.24%',d:'第6重仓'},{n:'高盛GSAM',p:'1.37%',d:'第8重仓'},{n:'但斌',p:'0.01%',d:'Q3近乎清仓'},{n:'木头姐',p:'0.98%',d:'新建仓'},{n:'第三点',p:'0%',d:'清仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'}]},
+{ticker:'TSM',company:'台积电',h:[{n:'第三点',p:'4.70%',d:'增持'},{n:'但斌',p:'4.28%',d:'持平'},{n:'高盛GSAM',p:'0.94%',d:'+83%'},{n:'木头姐',p:'1.39%',d:'-16%'},{n:'段永平',p:'0%',d:'清仓'}]},
 {ticker:'BRK.B',company:'伯克希尔B',h:[{n:'段永平',p:'24.18%',d:'第二大重仓'},{n:'李录',p:'14.98%',d:'第四大重仓'},{n:'贝莱德',p:'0.90%',d:'微减'},{n:'高盛GSAM',p:'0.62%',d:'持有'},{n:'特朗普',p:'$5M–$25M',d:'6月买入'}]},
-{ticker:'META',company:'Meta',h:[{n:'潘兴广场',p:'9.25%',d:'Q2增持'},{n:'但斌',p:'0.01%',d:'微量'},{n:'高盛GSAM',p:'1.36%',d:'+23.5%'},{n:'木头姐',p:'0.90%',d:'-48%'},{n:'第三点',p:'0%',d:'清仓'},{n:'特朗普',p:'$1M–$5M',d:'6月减持后补仓'}]},
+{ticker:'META',company:'Meta',h:[{n:'潘兴广场',p:'9.25%',d:'Q2增持'},{n:'但斌',p:'0.81%',d:'Q3大幅加仓'},{n:'高盛GSAM',p:'1.36%',d:'+23.5%'},{n:'木头姐',p:'0.90%',d:'-48%'},{n:'第三点',p:'0%',d:'清仓'},{n:'特朗普',p:'$1M–$5M',d:'6月减持后补仓'}]},
 {ticker:'PLTR',company:'Palantir',h:[{n:'木头姐',p:'3.54%',d:'减持'},{n:'段永平',p:'0.04%',d:'持平'},{n:'伯里',p:'Put 66%',d:'看跌期权$9.12亿'}]},
 {ticker:'QSR',company:'汉堡王母公司',h:[{n:'潘兴广场',p:'9.62%',d:'第6大重仓'},{n:'Baupost',p:'11.67%',d:'第二大重仓'}]},
 {ticker:'BAC',company:'美国银行',h:[{n:'巴菲特',p:'9.20%',d:'Q2-6.1%'},{n:'李录',p:'0%',d:'清仓'}]},
 {ticker:'OXY',company:'西方石油',h:[{n:'巴菲特',p:'4.30%',d:'重仓'},{n:'段永平',p:'2.61%',d:'持平'},{n:'李录',p:'0%',d:'清仓'}]},
-{ticker:'MU',company:'美光',h:[{n:'但斌',p:'10.33%',d:'+102%'},{n:'贝莱德',p:'1.80%',d:'第8重仓'},{n:'高盛GSAM',p:'0.65%',d:'减持'}]},
+{ticker:'MU',company:'美光',h:[{n:'但斌',p:'10.94%',d:'+2.2%'},{n:'贝莱德',p:'1.80%',d:'第8重仓'},{n:'高盛GSAM',p:'0.65%',d:'减持'}]},
 {ticker:'CRDO',company:'Credo',h:[{n:'段永平',p:'1.00%',d:'-7%'},{n:'橡树资本',p:'0.80%',d:'新建仓'}]},
 {ticker:'PDD',company:'拼多多',h:[{n:'段永平',p:'9.99%',d:'+27%'},{n:'李录',p:'22.17%',d:'+133%大幅加仓'}]},
 {ticker:'V',company:'Visa',h:[{n:'潘兴广场',p:'5.76%',d:'新建仓'},{n:'Baupost',p:'4.14%',d:'新建仓'},{n:'佩洛西',p:'$5M–$25M',d:'核心持仓'},{n:'特朗普',p:'$5M–$25M',d:'6月买入'}]}
@@ -254,18 +254,18 @@ const PERF=[
 
 const IND_COLORS={Technology:'#3b82f6',Financial:'#10b981',Consumer:'#f59e0b',Healthcare:'#ef4444',Energy:'#8b5cf6',Insurance:'#06b6d4',Fintech:'#ec4899',Semis:'#6366f1','ETF/杠杆':'#14b8a6','Media/Telecom':'#a855f7',Materials:'#84cc16',Industrial:'#f97316',RealEstate:'#d946ef',Other:'#94a3b8'};
 
-/* ===== 收益率：ann=历年年化(公开长期业绩)，y1=近一年(2025-10-16→2026-10-15)，s=口径来源 ===== */
+/* ===== 收益率：ann=历年年化(公开长期业绩)，y1=近一年(2025-10-24→2026-10-23)，s=口径来源 ===== */
 const RET={
-buffet:{ann:'19.9% (1965-2024, 59年)',y1:'+7.5%',s:'BRK.B 总回报'},
+buffet:{ann:'19.9% (1965-2024, 59年)',y1:'+10.2%',s:'BRK.B 总回报'},
 duan:{ann:'24% (苹果持仓14年)',y1:'—',s:'私募 无公开净值'},
-cathie:{ann:'12% (ARKK 2014-)',y1:'−1.1%',s:'ARKK 总回报'},
+cathie:{ann:'12% (ARKK 2014-)',y1:'−8.2%',s:'ARKK 总回报'},
 lilu:{ann:'20%+ (1997-2023)',y1:'—',s:'私募 无公开净值'},
-danbin:{ann:'7.3% (近6年)',y1:'+20.3%',s:'东方港湾 2026前3季'},
-gsam:{ann:'— (资管非基金)',y1:'+19.9%',s:'GS 母行股价'},
-blackrock:{ann:'~11% (近5年)',y1:'−2.3%',s:'BLK 股价(非旗下基金)'},
+danbin:{ann:'7.3% (近6年)',y1:'+20.3%',s:'东方港湾 2026前三季(9月底)'},
+gsam:{ann:'— (资管非基金)',y1:'+13.9%',s:'GS 母行股价'},
+blackrock:{ann:'~11% (近5年)',y1:'+0.5%',s:'BLK 股价(非旗下基金)'},
 oaktree:{ann:'~18.8% (成立以来)',y1:'—',s:'OAK 已退市'},
 baupost:{ann:'~19% (1982-2012)',y1:'—',s:'私募 无公开净值'},
-pershing:{ann:'~16% (2004-)',y1:'−18.1%',s:'PSH.L 总回报'},
+pershing:{ann:'~16% (2004-)',y1:'−20.7%',s:'PSH.L 总回报'},
 thirdpoint:{ann:'~15% (1996-)',y1:'—',s:'仅月度披露'},
 burry:{ann:'~20%+ (2013-23)',y1:'—',s:'基金已关闭'},
 pelosi:{ann:'不适用',y1:'—',s:'无基金'},
@@ -279,7 +279,7 @@ function sel(id){active=id;renderCards();renderTabs();renderDetail(id)}
 
 function renderCards(){
 document.getElementById('summaryCards').innerHTML=ids.map(id=>{const p=P[id];const disc=p.mode==='disc';const r=RET[id]||{ann:'—',y1:'—',s:''};
-const tag=disc?`<span class=pending-tag>${p.disc}</span>`:(p.q2?'<span class=pending-tag style=background:#e8f5e9;color:#2e7d32>✅Q2已更新</span>':'<span class=pending-tag>末次13F</span>');
+const tag=disc?`<span class=pending-tag>${p.disc}</span>`:(p.q3?'<span class=pending-tag style=background:#e8f5e9;color:#2e7d32>✅Q3已更新</span>':(p.q2?'<span class=pending-tag style=background:#e8f5e9;color:#2e7d32>✅Q2已更新</span>':'<span class=pending-tag>末次13F</span>'));
 const first=disc?`${p.h[0][0]} ${p.h[0][2]}`:`${p.h[0][0]} (${p.h[0][2]}%)`;
 const y1c=r.y1==='—'?'#999':((r.y1.charAt(0)==='−'||r.y1.charAt(0)==='-')?'#27ae60':'#e74c3c');
 return`<div class="summary-card${id===active?' active':''}" onclick="sel('${id}')"><div class=investor-name style=color:${p.color}>${p.name}${tag}</div><div class=investor-title>${p.full}</div><div class=stat-row><span class=label>历年年化</span><span class=value>${r.ann}</span></div><div class=stat-row><span class=label>近一年收益</span><span class=value style=color:${y1c}>${r.y1}<span style="color:#999;font-weight:400;font-size:10px"> ${r.s}</span></span></div><div class=stat-row><span class=label>${disc?'披露口径':'管理市值'}</span><span class=value>${p.aum}</span></div><div class=stat-row><span class=label>${disc?'披露标的':'持仓数量'}</span><span class=value>${p.h.length}项</span></div><div class=stat-row><span class=label>${disc?'首项':'第一重仓'}</span><span class=value>${first}</span></div><div class=stat-row><span class=label>数据源</span><span class=value>${p.source}</span></div></div>`}).join('');
@@ -291,7 +291,7 @@ document.getElementById('detailTabs').innerHTML=ids.map(id=>`<div class="tab${id
 
 function renderDetail(id){
 const p=P[id];const disc=p.mode==='disc';
-const q2note=disc?(p.note):(p.q2?'✅ Q2 2026 13F已提交 · 以下为Q2数据(截至2026年6月30日)':p.note);
+const q2note=disc?(p.note):(p.q3?'✅ Q3 2026 13F已提交 · 以下为Q3数据(截至2026年9月30日)':(p.q2?'✅ Q2 2026 13F已提交 · 以下为Q2数据(截至2026年6月30日)':p.note));
 document.getElementById('detailSource').innerHTML=`${q2note}<br>数据来源: ${p.url?`<a href="${p.url}" target=_blank>${p.source}</a>`:p.source}${disc?'':' · SEC 13F'}`;
 const c4=disc?'金额区间':'占比',c5=disc?'类别':'市值';
 const rows=p.h.map((r,i)=>{let chg=r[5],cl='change-neutral',ic='⚪';
